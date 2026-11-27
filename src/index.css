@@ -1,0 +1,134 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e1b4b, #312e81);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#root > div {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  padding: 45px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  min-width: 320px;
+}
+
+h1 {
+  font-size: 75px;
+  font-weight: 800;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #38bdf8, #a78bfa);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+button {
+  border: none;
+  outline: none;
+  padding: 13px 25px;
+  margin: 7px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(99, 102, 241, 0.5);
+}
+
+button:active {
+  transform: scale(0.94);
+}
+
+button:last-child {
+  margin-top: 20px;
+  width: 90%;
+  background: linear-gradient(135deg, #06b6d4, #3b82f6);
+}
+
+/* Modal */
+
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 350px;
+  min-height: 200px;
+  padding: 55px 30px;
+  border-radius: 22px;
+  background: rgba(30, 41, 70, 0.97);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.6);
+  animation: modalOpen 0.35s ease;
+  z-index: 10;
+}
+
+.modal p {
+  font-size: 25px;
+  line-height: 1.6;
+  color: #e0e7ff;
+}
+
+.xicon {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.xicon:hover {
+  transform: rotate(90deg) scale(1.2);
+}
+
+@keyframes modalOpen {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -45%) scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@media (max-width: 400px) {
+  #root > div {
+    min-width: 280px;
+    padding: 30px 20px;
+  }
+
+  .modal {
+    width: 90%;
+  }
+}

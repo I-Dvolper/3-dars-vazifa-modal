@@ -29,7 +29,7 @@ function App() {
         stateModal && (
           <div className='modal'>
             <img className='xicon' src={xicon} alt="xicon" onClick={closeModal} />
-            <p>Lorem, ipsum <br /> dolor.</p>
+            <p>Lorem, ipsum <br /> dolorrr</p>
           </div>
         )
       }
